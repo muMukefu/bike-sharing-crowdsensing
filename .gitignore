@@ -1,0 +1,12 @@
+# 数据文件（版权/体积原因，不上传原始数据）
+data/*.csv
+data/*.zip
+data/__MACOSX/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# IDE 临时文件
+.screenshots/
+.venv/
