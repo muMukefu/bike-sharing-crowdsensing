@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1210" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1560" height="1210" fill="#ffffff"/>
+
+  <!-- 标题 -->
+  <rect x="60" y="26" width="96" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="108" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4f46e5">时序图</text>
+  <text x="60" y="88" font-size="25" font-weight="700" fill="#0f172a">需求预测与仿真实验时序</text>
+  <text x="60" y="114" font-size="12.5" fill="#64748b">公开订单为基线 · 合成隐式需求模拟真实缺口 · 多参数 × 多随机种子取均值</text>
+
+  <!-- ===== 参与者 ===== -->
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <g><rect x="10" y="136" width="200" height="64" rx="10" fill="#fffbeb" stroke="#fcd34d"/><text x="110" y="163" fill="#b45309">数据源</text><text x="110" y="185" font-size="10.5" font-weight="400" fill="#92400e">公开订单 D</text></g>
+    <g><rect x="230" y="136" width="200" height="64" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/><text x="330" y="163" fill="#6d28d9">仿真器</text><text x="330" y="185" font-size="10.5" font-weight="400" fill="#5b21b6">未满足需求 · 反馈</text></g>
+    <g><rect x="450" y="136" width="200" height="64" rx="10" fill="#eef2ff" stroke="#a5b4fc"/><text x="550" y="163" fill="#4338ca">特征工程</text><text x="550" y="185" font-size="10.5" font-weight="400" fill="#3730a3">网格化 · 特征</text></g>
+    <g><rect x="670" y="136" width="200" height="64" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/><text x="770" y="163" fill="#047857">XGBoost</text><text x="770" y="185" font-size="10.5" font-weight="400" fill="#065f46">需求预测</text></g>
+    <g><rect x="890" y="136" width="200" height="64" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="990" y="163" fill="#b45309">下界校正</text><text x="990" y="185" font-size="9.8" font-weight="400" fill="#9a3412">ŷ = max(ŷ_base, D+F)</text></g>
+    <g><rect x="1110" y="136" width="200" height="64" rx="10" fill="#f0fdf4" stroke="#86efac"/><text x="1210" y="163" fill="#15803d">评估模块</text><text x="1210" y="185" font-size="10.5" font-weight="400" fill="#166534">MAE · F1 · 识别率</text></g>
+    <g><rect x="1330" y="136" width="200" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd"/><text x="1430" y="163" fill="#1d4ed8">调度模块</text><text x="1430" y="185" font-size="10.5" font-weight="400" fill="#1e40af">激励 · 派车</text></g>
+  </g>
+
+  <!-- ===== 生命线 ===== -->
+  <g stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="6 6">
+    <line x1="110" y1="200" x2="110" y2="1090"/><line x1="330" y1="200" x2="330" y2="1090"/>
+    <line x1="550" y1="200" x2="550" y2="1090"/><line x1="770" y1="200" x2="770" y2="1090"/>
+    <line x1="990" y1="200" x2="990" y2="1090"/><line x1="1210" y1="200" x2="1210" y2="1090"/>
+    <line x1="1430" y1="200" x2="1430" y2="1090"/>
+  </g>
+
+  <!-- ===== 激活条 ===== -->
+  <g>
+    <rect x="105" y="268" width="10" height="150" fill="#fbbf24" opacity="0.28"/>
+    <rect x="325" y="278" width="10" height="160" fill="#a78bfa" opacity="0.28"/>
+    <rect x="545" y="420" width="10" height="250" fill="#818cf8" opacity="0.28"/>
+    <rect x="765" y="690" width="10" height="125" fill="#34d399" opacity="0.28"/>
+    <rect x="985" y="738" width="10" height="120" fill="#fb923c" opacity="0.28"/>
+    <rect x="1205" y="828" width="10" height="172" fill="#4ade80" opacity="0.28"/>
+    <rect x="1425" y="930" width="10" height="76" fill="#60a5fa" opacity="0.28"/>
+  </g>
+
+  <!-- ===== loop 片段 ===== -->
+  <rect x="60" y="214" width="1460" height="806" rx="6" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="7 5"/>
+  <path d="M60 214 H128 V238 L120 244 H60 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="70" y="233" font-size="11.5" font-weight="700" fill="#334155">loop</text>
+  <text x="140" y="232" font-size="11.5" fill="#475569">[每组参数：p ∈ {0, 0.1, …, 1.0} × scale ∈ {0.25, …, 4.0} × 3 个随机种子]</text>
+
+  <!-- 消息 -->
+  <g stroke="#64748b" stroke-width="1.7" fill="none">
+    <line x1="112" y1="272" x2="326" y2="272" marker-end="url(#arw)"/>
+    <line x1="112" y1="402" x2="546" y2="402" marker-end="url(#arw)"/>
+    <line x1="548" y1="472" x2="766" y2="472" marker-end="url(#arw)"/>
+    <line x1="548" y1="590" x2="766" y2="590" marker-end="url(#arw)"/>
+    <line x1="768" y1="752" x2="986" y2="752" marker-end="url(#arw)"/>
+    <line x1="988" y1="832" x2="1206" y2="832" marker-end="url(#arw)"/>
+    <line x1="1208" y1="932" x2="1426" y2="932" marker-end="url(#arw)"/>
+  </g>
+  <g font-size="11.5" fill="#334155">
+    <text x="220" y="264" text-anchor="middle">借还记录 D, R, S</text>
+    <text x="330" y="394" text-anchor="middle">D, F</text>
+    <text x="660" y="464" text-anchor="middle">仅订单特征 D</text>
+    <text x="660" y="582" text-anchor="middle">D + 反馈特征 F</text>
+    <text x="880" y="744" text-anchor="middle">原始预测 ŷ_base</text>
+    <text x="1100" y="824" text-anchor="middle">ŷ_corrected, y</text>
+    <text x="1320" y="924" text-anchor="middle">缺车 / 淤积清单</text>
+  </g>
+
+  <!-- 自调用：仿真器 -->
+  <g stroke="#64748b" stroke-width="1.7" fill="none">
+    <path d="M336 304 H386 V330 H340" marker-end="url(#arw)"/>
+    <path d="M336 350 H386 V376 H340" marker-end="url(#arw)"/>
+  </g>
+  <text x="396" y="320" font-size="11" fill="#334155">合成未满足需求 U（短缺 / 独立冲击）</text>
+  <text x="396" y="366" font-size="11" fill="#334155">按概率 p 采样反馈 F</text>
+
+  <!-- alt 片段 -->
+  <rect x="90" y="436" width="1400" height="220" rx="6" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <path d="M90 436 H156 V458 L148 464 H90 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.1"/>
+  <text x="100" y="454" font-size="11" font-weight="700" fill="#334155">alt</text>
+  <text x="166" y="453" font-size="11" fill="#b45309">[仅订单基线]</text>
+  <line x1="90" y1="520" x2="1490" y2="520" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="100" y="538" font-size="11" fill="#047857">[订单 + 众包反馈]</text>
+
+  <!-- 自调用：特征工程 -->
+  <g stroke="#64748b" stroke-width="1.7" fill="none">
+    <path d="M556 414 H606 V440 H560" marker-end="url(#arw)"/>
+  </g>
+  <text x="616" y="430" font-size="11" fill="#334155">1km×2h 网格化聚合，构建特征（含 F）</text>
+
+  <!-- 自调用：XGBoost -->
+  <g stroke="#64748b" stroke-width="1.7" fill="none">
+    <path d="M776 690 H826 V716 H780" marker-end="url(#arw)"/>
+  </g>
+  <text x="836" y="706" font-size="11" fill="#334155">前向分步叠树训练（加法模型）</text>
+
+  <!-- 自调用：校正 -->
+  <g stroke="#64748b" stroke-width="1.7" fill="none">
+    <path d="M996 786 H1046 V812 H1000" marker-end="url(#arw)"/>
+  </g>
+  <text x="1056" y="802" font-size="11" fill="#334155">ŷ = max(ŷ_base, D+F)</text>
+
+  <!-- 自调用：评估 -->
+  <g stroke="#64748b" stroke-width="1.7" fill="none">
+    <path d="M1216 868 H1266 V894 H1220" marker-end="url(#arw)"/>
+  </g>
+  <text x="1276" y="884" font-size="11" fill="#334155">MAE / RMSE / F1 / 需求识别率</text>
+
+  <!-- 自调用：调度 -->
+  <g stroke="#64748b" stroke-width="1.7" fill="none">
+    <path d="M1436 968 H1486 V994 H1440" marker-end="url(#arw)"/>
+  </g>
+  <text x="1496" y="984" font-size="11" fill="#334155">券 / 红包</text>
+
+  <!-- 汇总（loop 外） -->
+  <g stroke="#15803d" stroke-width="1.7" fill="none">
+    <path d="M1216 1058 H1266 V1084 H1220" marker-end="url(#arw)"/>
+  </g>
+  <text x="1276" y="1074" font-size="11" fill="#15803d">汇总各组均值（p / scale × 3 种子）</text>
+
+  <!-- 输出说明 -->
+  <g font-size="11.5">
+    <rect x="120" y="1108" width="330" height="34" rx="17" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="285" y="1130" text-anchor="middle" fill="#166534">① 识别率随反馈覆盖率 p 变化</text>
+    <rect x="490" y="1108" width="300" height="34" rx="17" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="640" y="1130" text-anchor="middle" fill="#166534">② 未满足需求规模敏感性</text>
+    <rect x="830" y="1108" width="360" height="34" rx="17" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="1010" y="1130" text-anchor="middle" fill="#166534">③ 特征重要性（F 排名第二）</text>
+  </g>
+
+  <text x="780" y="1178" text-anchor="middle" font-size="11" fill="#64748b">时序图：从上到下依次为数据注入、特征构建、训练与校正、评估、调度；loop 表示对每组参数重复，alt 表示基线对比</text>
+</svg>

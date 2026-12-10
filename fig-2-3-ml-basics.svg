@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 800" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+    <marker id="gl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6366f1"/></marker>
+    <marker id="gu" viewBox="0 0 10 10" refX="5" refY="2" markerWidth="7" markerHeight="7" orient="auto"><path d="M5,0 L10,10 L0,10 z" fill="#6366f1"/></marker>
+  </defs>
+  <rect width="1520" height="800" fill="#ffffff"/>
+
+  <rect x="60" y="22" width="86" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="103" y="38" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4f46e5">技术原理</text>
+  <text x="60" y="82" font-size="24" font-weight="700" fill="#0f172a">机器学习的基本原理：模型 — 参数 — 训练 — 测试</text>
+
+  <!-- ===== 训练循环 ===== -->
+  <g>
+    <!-- A 训练数据 -->
+    <rect x="70" y="104" width="280" height="128" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+    <text x="88" y="134" font-size="14" font-weight="700" fill="#0f172a">① 训练数据</text>
+    <text x="88" y="162" font-size="11.5" fill="#475569">特征 x：网格 · 时段 · 借还量 · 反馈 F</text>
+    <text x="88" y="186" font-size="11.5" fill="#475569">标签 y：真实需求 D_true</text>
+    <text x="88" y="210" font-size="11.5" fill="#94a3b8">（模型从“样本对”中学习）</text>
+
+    <!-- B 模型 -->
+    <rect x="390" y="104" width="280" height="128" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+    <text x="408" y="134" font-size="14" font-weight="700" fill="#5b21b6">② 模型 f(x; θ)</text>
+    <text x="408" y="162" font-size="11.5" fill="#475569">由参数 θ 决定的一族函数</text>
+    <text x="408" y="186" font-size="11.5" fill="#475569">即“假设空间”，θ 待学习</text>
+    <text x="408" y="210" font-size="11.5" fill="#94a3b8">本文中由多棵回归树叠加而成</text>
+
+    <!-- C 预测 -->
+    <rect x="710" y="104" width="280" height="128" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+    <text x="728" y="134" font-size="14" font-weight="700" fill="#0f172a">③ 前向预测</text>
+    <text x="728" y="166" font-size="16" font-weight="700" fill="#0d9488">ŷ = f(x; θ)</text>
+    <text x="728" y="194" font-size="11.5" fill="#475569">用当前参数给出预测值</text>
+    <text x="728" y="216" font-size="11.5" fill="#94a3b8">对应某网格某时段的需求量</text>
+
+    <!-- D 损失 -->
+    <rect x="1030" y="104" width="280" height="128" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="1.6"/>
+    <text x="1048" y="134" font-size="14" font-weight="700" fill="#b45309">④ 损失 L(y, ŷ)</text>
+    <text x="1048" y="162" font-size="11.5" fill="#475569">衡量预测与真实的偏差</text>
+    <text x="1048" y="186" font-size="11.5" fill="#475569">回归常用平方损失 / 绝对损失</text>
+    <text x="1048" y="210" font-size="11.5" fill="#94a3b8">训练目标：最小化经验损失</text>
+
+    <!-- E 优化 -->
+    <rect x="1030" y="272" width="280" height="112" rx="12" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.6"/>
+    <text x="1048" y="302" font-size="14" font-weight="700" fill="#4338ca">⑤ 优化：更新参数</text>
+    <text x="1048" y="330" font-size="14" font-weight="700" fill="#4338ca">θ ← θ − η · ∇L</text>
+    <text x="1048" y="356" font-size="11.5" fill="#475569">沿负梯度方向调整 θ（η 为学习率）</text>
+  </g>
+
+  <!-- 箭头 -->
+  <line x1="352" y1="168" x2="386" y2="168" stroke="#64748b" stroke-width="2" marker-end="url(#g)"/>
+  <line x1="672" y1="168" x2="706" y2="168" stroke="#64748b" stroke-width="2" marker-end="url(#g)"/>
+  <line x1="992" y1="168" x2="1026" y2="168" stroke="#64748b" stroke-width="2" marker-end="url(#g)"/>
+  <line x1="1170" y1="234" x2="1170" y2="268" stroke="#64748b" stroke-width="2" marker-end="url(#g)"/>
+  <!-- 迭代回路 -->
+  <path d="M1170 386 V414 H530 V236" fill="none" stroke="#6366f1" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#gu)"/>
+  <text x="700" y="406" font-size="12" font-weight="700" fill="#4f46e5">迭代：前向预测 → 反向传播求梯度 → 更新参数，直至损失收敛</text>
+
+  <!-- ===== 数据集划分 ===== -->
+  <rect x="60" y="452" width="680" height="288" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="88" y="492" font-size="15.5" font-weight="700" fill="#0f172a">数据集划分：训练 / 验证 / 测试</text>
+  <g>
+    <rect x="88" y="520" width="496" height="46" fill="#dbeafe" stroke="#93c5fd"/>
+    <rect x="584" y="520" width="62" height="46" fill="#fef3c7" stroke="#fcd34d"/>
+    <rect x="646" y="520" width="66" height="46" fill="#dcfce7" stroke="#86efac"/>
+    <text x="336" y="549" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">训练集 80%</text>
+    <text x="615" y="549" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">验证 10%</text>
+    <text x="679" y="549" text-anchor="middle" font-size="10" font-weight="700" fill="#15803d">测试 10%</text>
+  </g>
+  <text x="88" y="606" font-size="12.5" fill="#334155">· 训练集：拟合模型参数 θ，使损失下降</text>
+  <text x="88" y="636" font-size="12.5" fill="#334155">· 验证集：调节超参数、早停，防止过拟合</text>
+  <text x="88" y="666" font-size="12.5" fill="#334155">· 测试集：仅用于最终评估泛化能力，绝不参与调参</text>
+  <text x="88" y="704" font-size="11" fill="#94a3b8">本文按时间顺序划分，前 80% 时段训练、其余测试</text>
+
+  <!-- ===== 为什么不用深度学习 ===== -->
+  <rect x="770" y="452" width="700" height="288" rx="14" fill="#fbfaff" stroke="#e9e5ff"/>
+  <text x="798" y="492" font-size="15.5" font-weight="700" fill="#5b21b6">为什么本文不采用深度学习？</text>
+  <g font-size="12.5" fill="#334155">
+    <text x="798" y="530">· 数据规模中等：十万级订单、TOP200 网格 × 时段，深层网络参数多、易过拟合</text>
+    <text x="798" y="566">· 特征是结构化表格量：借还量、时段、星期、反馈次数，树模型更契合</text>
+    <text x="798" y="602">· 精度与效率：中小表格数据上 XGBoost 与深度网络相当，但训练更快、调参更省</text>
+    <text x="798" y="638">· 可解释与可复现：特征重要性便于检验反馈 F 是否被利用，实验更易复现</text>
+  </g>
+  <text x="798" y="700" font-size="12.5" font-weight="700" fill="#5b21b6">结论：结构化表格 + 中等规模，树模型是更划算的选择。</text>
+</svg>

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1000" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <defs>
+    <marker id="up" viewBox="0 0 10 10" refX="5" refY="2" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0 L10,10 L0,10 z" fill="#0d9488"/></marker>
+    <marker id="down" viewBox="0 0 10 10" refX="5" refY="8" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,10 L0,0 L10,0 z" fill="#d97706"/></marker>
+  </defs>
+  <rect width="1560" height="1000" fill="#ffffff"/>
+
+  <!-- 标题 -->
+  <rect x="40" y="24" width="96" height="24" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="88" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">系统架构</text>
+  <text x="40" y="92" font-size="25" font-weight="700" fill="#0f172a">端 — 边 — 云 三层系统架构</text>
+  <text x="40" y="118" font-size="12.5" fill="#64748b">三层沿同一竖直线自下而上递进：终端采集 → 边缘校验 → 云端训练与决策，数据上行、策略下行</text>
+
+  <!-- ============ 云端 层 ============ -->
+  <rect x="43" y="153" width="1480" height="220" rx="16" fill="#0f172a" opacity="0.04"/>
+  <rect x="40" y="150" width="1480" height="220" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="40" y="150" width="8" height="220" rx="4" fill="#2563eb"/>
+
+  <!-- 云端 插画 -->
+  <g transform="translate(300,258)">
+    <circle cx="-52" cy="8" r="32" fill="#f8fbff" stroke="#bfdbfe" stroke-width="2.2"/>
+    <circle cx="0" cy="-12" r="44" fill="#f8fbff" stroke="#bfdbfe" stroke-width="2.2"/>
+    <circle cx="52" cy="8" r="32" fill="#f8fbff" stroke="#bfdbfe" stroke-width="2.2"/>
+    <rect x="-52" y="4" width="104" height="40" rx="20" fill="#f8fbff" stroke="#bfdbfe" stroke-width="2.2"/>
+    <rect x="-50" y="8" width="100" height="32" fill="#f8fbff"/>
+    <g stroke="#cbd5e1" stroke-width="2"><line x1="-30" y1="2" x2="30" y2="2"/><line x1="-30" y1="14" x2="30" y2="14"/><line x1="-30" y1="26" x2="30" y2="26"/></g>
+    <circle cx="24" cy="2" r="2.6" fill="#22c55e"/><circle cx="24" cy="14" r="2.6" fill="#f59e0b"/><circle cx="24" cy="26" r="2.6" fill="#22c55e"/>
+  </g>
+  <text x="300" y="336" text-anchor="middle" font-size="11" fill="#64748b">云端数据中心</text>
+
+  <!-- 云端 文字 -->
+  <rect x="560" y="166" width="44" height="26" rx="8" fill="#eff6ff"/>
+  <text x="582" y="184" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">01</text>
+  <text x="616" y="186" font-size="17" font-weight="700" fill="#1d4ed8">云端 · 全局训练与调度决策</text>
+  <line x1="560" y1="200" x2="1484" y2="200" stroke="#eef2f7"/>
+  <g fill="#1e3a8a"><rect x="562" y="217" width="7" height="7" rx="2"/><rect x="562" y="247" width="7" height="7" rx="2"/><rect x="562" y="277" width="7" height="7" rx="2"/></g>
+  <text x="580" y="226" font-size="12.5" fill="#334155">汇聚边缘上传的订单 D 与有效反馈 U，完成清洗、网格化与特征构造</text>
+  <text x="580" y="256" font-size="12.5" fill="#334155">训练 XGBoost 需求预测模型（含下界约束 ŷ ≥ D+F），输出各网格未来需求</text>
+  <text x="580" y="286" font-size="12.5" fill="#334155">生成缺车区 / 淤积区调度清单与激励预算，周期性重训 + 在线增量更新</text>
+  <text x="580" y="330" font-size="10.5" fill="#94a3b8">部署位置：区域级机房或公有云，承担全局数据存储与模型训练</text>
+
+  <!-- 层间连接 1 -->
+  <line x1="284" y1="416" x2="284" y2="374" stroke="#0d9488" stroke-width="2.6" stroke-dasharray="8 5" marker-end="url(#up)"/>
+  <line x1="346" y1="374" x2="346" y2="416" stroke="#d97706" stroke-width="2.6" marker-end="url(#down)"/>
+  <text x="272" y="400" text-anchor="end" font-size="10.5" fill="#0d9488">数据上行</text>
+  <text x="358" y="400" font-size="10.5" fill="#b45309">策略下行</text>
+
+  <!-- ============ 边缘层 ============ -->
+  <rect x="43" y="423" width="1480" height="220" rx="16" fill="#0f172a" opacity="0.04"/>
+  <rect x="40" y="420" width="1480" height="220" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="40" y="420" width="8" height="220" rx="4" fill="#7c3aed"/>
+
+  <!-- 边缘 插画 -->
+  <g>
+    <g stroke="#c4b5fd" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.9">
+      <path d="M238 486 q-16 -14 0 -28"/><path d="M224 496 q-24 -22 0 -44"/>
+      <path d="M362 486 q16 -14 0 -28"/><path d="M376 496 q24 -22 0 -44"/>
+    </g>
+    <line x1="300" y1="452" x2="300" y2="430" stroke="#8b5cf6" stroke-width="3"/>
+    <circle cx="300" cy="426" r="6" fill="#8b5cf6"/>
+    <rect x="246" y="452" width="108" height="78" rx="8" fill="#f5f3ff" stroke="#a78bfa" stroke-width="2.2"/>
+    <g stroke="#c4b5fd" stroke-width="2.5" stroke-linecap="round">
+      <line x1="262" y1="474" x2="338" y2="474"/><line x1="262" y1="492" x2="338" y2="492"/><line x1="262" y1="510" x2="338" y2="510"/>
+    </g>
+    <circle cx="330" cy="474" r="3" fill="#22c55e"/><circle cx="330" cy="492" r="3" fill="#22c55e"/><circle cx="330" cy="510" r="3" fill="#f59e0b"/>
+    <rect x="293" y="530" width="14" height="98" fill="#e2e8f0" stroke="#cbd5e1"/>
+    <rect x="262" y="624" width="76" height="10" rx="4" fill="#cbd5e1"/>
+  </g>
+  <text x="300" y="606" text-anchor="middle" font-size="11" fill="#64748b">边缘计算节点</text>
+
+  <!-- 边缘 文字 -->
+  <rect x="560" y="436" width="44" height="26" rx="8" fill="#f5f3ff"/>
+  <text x="582" y="454" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">02</text>
+  <text x="616" y="456" font-size="17" font-weight="700" fill="#6d28d9">边缘层 · 就近实时校验</text>
+  <line x1="560" y1="470" x2="1484" y2="470" stroke="#f1f0fb"/>
+  <g fill="#4c1d95"><rect x="562" y="487" width="7" height="7" rx="2"/><rect x="562" y="517" width="7" height="7" rx="2"/><rect x="562" y="547" width="7" height="7" rx="2"/></g>
+  <text x="580" y="496" font-size="12.5" fill="#334155">接收用户"无车可用"反馈，比对区域实时车辆分布，确无车才计为有效样本 U</text>
+  <text x="580" y="526" font-size="12.5" fill="#334155">实时汇聚车辆 GPS 与电子锁状态，维护区域车辆存量地图</text>
+  <text x="580" y="556" font-size="12.5" fill="#334155">承接云端策略，推送激励弹窗、生成调度派单，执行结果回流上报</text>
+  <text x="580" y="600" font-size="10.5" fill="#94a3b8">部署位置：道路侧机柜或基站，靠近用户以降低响应时延</text>
+
+  <!-- 层间连接 2 -->
+  <line x1="284" y1="686" x2="284" y2="644" stroke="#0d9488" stroke-width="2.6" stroke-dasharray="8 5" marker-end="url(#up)"/>
+  <line x1="346" y1="644" x2="346" y2="686" stroke="#d97706" stroke-width="2.6" marker-end="url(#down)"/>
+  <text x="272" y="670" text-anchor="end" font-size="10.5" fill="#0d9488">数据上行</text>
+  <text x="358" y="670" font-size="10.5" fill="#b45309">策略下行</text>
+
+  <!-- ============ 终端层 ============ -->
+  <rect x="43" y="693" width="1480" height="220" rx="16" fill="#0f172a" opacity="0.04"/>
+  <rect x="40" y="690" width="1480" height="220" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="40" y="690" width="8" height="220" rx="4" fill="#0d9488"/>
+
+  <!-- 终端 插画 -->
+  <line x1="150" y1="846" x2="460" y2="846" stroke="#cbd5e1" stroke-width="2"/>
+  <g stroke="#334155" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="238" cy="806" r="30"/><circle cx="352" cy="806" r="30"/>
+    <path d="M238 806 L280 750 L330 750 L352 806"/><path d="M280 750 L308 806"/><path d="M330 750 L340 728 L356 734"/>
+    <path d="M280 750 L274 740"/><circle cx="304" cy="778" r="8"/>
+  </g>
+  <rect x="336" y="710" width="30" height="22" rx="3" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <g transform="translate(404,700)">
+    <rect x="0" y="0" width="54" height="92" rx="11" fill="#0f172a" stroke="#334155" stroke-width="2.5"/>
+    <rect x="7" y="11" width="40" height="66" rx="5" fill="#e0f2fe"/>
+    <path d="M27 30 a11 11 0 0 1 11 11 c0 9 -11 20 -11 20 s-11 -11 -11 -20 a11 11 0 0 1 11 -11 z" fill="#ef4444"/>
+    <circle cx="27" cy="41" r="4" fill="#ffffff"/>
+  </g>
+  <text x="300" y="884" text-anchor="middle" font-size="11" fill="#64748b">单车 · 手机 · 智能锁</text>
+
+  <!-- 终端 文字 -->
+  <rect x="560" y="706" width="44" height="26" rx="8" fill="#ecfdf5"/>
+  <text x="582" y="724" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">03</text>
+  <text x="616" y="726" font-size="17" font-weight="700" fill="#047857">终端层 · 单车与手机采集</text>
+  <line x1="560" y1="740" x2="1484" y2="740" stroke="#eafaf3"/>
+  <g fill="#065f46"><rect x="562" y="757" width="7" height="7" rx="2"/><rect x="562" y="787" width="7" height="7" rx="2"/><rect x="562" y="817" width="7" height="7" rx="2"/></g>
+  <text x="580" y="766" font-size="12.5" fill="#334155">车辆智能锁：北斗 / GPS 秒级定位，开 / 关锁事件自动形成订单记录</text>
+  <text x="580" y="796" font-size="12.5" fill="#334155">用户 App：扫码开锁、还车形成订单 D；搜索无果时自动记录位置与时间</text>
+  <text x="580" y="826" font-size="12.5" fill="#334155">众包反馈：一键"无车可用"，位置时间自动携带，可选上传现场图片</text>
+  <text x="580" y="870" font-size="10.5" fill="#94a3b8">采集频率：开锁事件实时上报，车辆位置约每 30 秒一次</text>
+
+  <!-- 图例 -->
+  <g transform="translate(860,942)">
+    <line x1="0" y1="0" x2="34" y2="0" stroke="#0d9488" stroke-width="2.6" stroke-dasharray="8 5" marker-end="url(#up)"/>
+    <text x="44" y="4" font-size="11" fill="#0d9488">数据上行（终端 → 边缘 → 云端）</text>
+    <line x1="300" y1="0" x2="334" y2="0" stroke="#d97706" stroke-width="2.6" marker-end="url(#down)"/>
+    <text x="344" y="4" font-size="11" fill="#b45309">策略下行</text>
+  </g>
+</svg>
