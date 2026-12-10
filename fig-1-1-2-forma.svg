@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="ag" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#2E7D32"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <!-- 标题条 -->
+  <rect x="40" y="28" width="1520" height="76" rx="12" fill="#2E7D32"/>
+  <text x="72" y="78" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="30" font-weight="bold" fill="#FFFFFF">Forma 等 [2]：三步数学启发式</text>
+  <text x="1528" y="76" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#D8EED5" text-anchor="end">TR-B, 2015</text>
+
+  <!-- 左侧场景 -->
+  <rect x="40" y="124" width="900" height="736" rx="12" fill="#FAFBFD" stroke="#E1E6EE" stroke-width="1.5"/>
+  <rect x="48" y="132" width="884" height="720" rx="8" fill="#F7FAF7"/>
+  <text x="80" y="172" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#555555">原问题：上千个站点同时求解，规模过大</text>
+
+  <!-- 三个子区域 -->
+  <g font-family="Microsoft YaHei, SimHei, sans-serif">
+    <rect x="80" y="196" width="250" height="250" rx="12" fill="#EDF6EC" stroke="#7FB77E" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="98" y="226" font-size="18" font-weight="bold" fill="#2E7D32">子区域 1</text>
+
+    <rect x="360" y="196" width="250" height="250" rx="12" fill="#EAF1FB" stroke="#7B9FD1" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="378" y="226" font-size="18" font-weight="bold" fill="#2F5597">子区域 2</text>
+
+    <rect x="640" y="196" width="250" height="250" rx="12" fill="#FDF1E7" stroke="#D79B6A" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="658" y="226" font-size="18" font-weight="bold" fill="#C55A11">子区域 3</text>
+  </g>
+
+  <!-- 子区域内站点与路径 -->
+  <g stroke-width="2.5" fill="none">
+    <polyline points="130,320 205,360 280,320" stroke="#7FB77E" stroke-dasharray="7 5"/>
+    <polyline points="410,320 485,360 560,320" stroke="#7B9FD1" stroke-dasharray="7 5"/>
+    <polyline points="690,320 765,360 840,320" stroke="#D79B6A" stroke-dasharray="7 5"/>
+  </g>
+  <g>
+    <g stroke="#5F6B7A" stroke-width="2" fill="none">
+      <rect x="108" y="326" width="44" height="7"/><circle cx="116" cy="344" r="6"/><circle cx="144" cy="344" r="6"/>
+      <rect x="183" y="366" width="44" height="7"/><circle cx="191" cy="384" r="6"/><circle cx="219" cy="384" r="6"/>
+      <rect x="258" y="326" width="44" height="7"/><circle cx="266" cy="344" r="6"/><circle cx="294" cy="344" r="6"/>
+
+      <rect x="388" y="326" width="44" height="7"/><circle cx="396" cy="344" r="6"/><circle cx="424" cy="344" r="6"/>
+      <rect x="463" y="366" width="44" height="7"/><circle cx="471" cy="384" r="6"/><circle cx="499" cy="384" r="6"/>
+      <rect x="538" y="326" width="44" height="7"/><circle cx="546" cy="344" r="6"/><circle cx="574" cy="344" r="6"/>
+
+      <rect x="668" y="326" width="44" height="7"/><circle cx="676" cy="344" r="6"/><circle cx="704" cy="344" r="6"/>
+      <rect x="743" y="366" width="44" height="7"/><circle cx="751" cy="384" r="6"/><circle cx="779" cy="384" r="6"/>
+      <rect x="818" y="326" width="44" height="7"/><circle cx="826" cy="344" r="6"/><circle cx="854" cy="344" r="6"/>
+    </g>
+  </g>
+
+  <!-- 卡车与簇间路线 -->
+  <path d="M 205 455 C 260 590, 700 590, 765 455" fill="none" stroke="#2E7D32" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#ag)"/>
+  <g>
+    <rect x="420" y="520" width="130" height="44" rx="4" fill="#4CAF50" stroke="#2E7D32" stroke-width="2"/>
+    <rect x="550" y="530" width="42" height="34" rx="3" fill="#388E3C"/>
+    <circle cx="448" cy="568" r="13" fill="#2B2B2B"/><circle cx="448" cy="568" r="5" fill="#9B9B9B"/>
+    <circle cx="572" cy="568" r="13" fill="#2B2B2B"/><circle cx="572" cy="568" r="5" fill="#9B9B9B"/>
+    <g stroke="#FFFFFF" stroke-width="2" fill="none">
+      <circle cx="440" cy="514" r="5"/><circle cx="455" cy="514" r="5"/><line x1="440" y1="514" x2="447" y2="505"/><line x1="447" y1="505" x2="455" y2="514"/>
+      <circle cx="475" cy="514" r="5"/><circle cx="490" cy="514" r="5"/><line x1="475" y1="514" x2="482" y2="505"/><line x1="482" y1="505" x2="490" y2="514"/>
+    </g>
+  </g>
+  <text x="485" y="620" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" fill="#333333" text-anchor="middle">子区域内部求解后，再串联访问路径</text>
+
+  <!-- 三步 -->
+  <g font-family="Microsoft YaHei, SimHei, sans-serif">
+    <rect x="80" y="660" width="250" height="72" rx="10" fill="#EDF6EC" stroke="#7FB77E" stroke-width="1.5"/>
+    <circle cx="112" cy="696" r="16" fill="#2E7D32"/>
+    <text x="112" y="702" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="140" y="702" font-size="17" fill="#333333">确定各站装卸量</text>
+
+    <rect x="355" y="660" width="250" height="72" rx="10" fill="#EAF1FB" stroke="#7B9FD1" stroke-width="1.5"/>
+    <circle cx="387" cy="696" r="16" fill="#2F5597"/>
+    <text x="387" y="702" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="415" y="702" font-size="17" fill="#333333">聚类划分子区域</text>
+
+    <rect x="630" y="660" width="250" height="72" rx="10" fill="#FDF1E7" stroke="#D79B6A" stroke-width="1.5"/>
+    <circle cx="662" cy="696" r="16" fill="#C55A11"/>
+    <text x="662" y="702" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="690" y="702" font-size="17" fill="#333333">路径构造 + 局部搜索</text>
+  </g>
+  <g stroke="#8C8C8C" stroke-width="1.8" marker-end="url(#ag)">
+    <line x1="332" y1="696" x2="351" y2="696"/>
+    <line x1="607" y1="696" x2="626" y2="696"/>
+  </g>
+  <text x="480" y="798" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#666666" text-anchor="middle">分解后各子问题独立求解，显著降低整体求解规模</text>
+
+  <!-- 右侧要点 -->
+  <rect x="970" y="124" width="590" height="736" rx="12" fill="#FFFFFF" stroke="#E1E6EE" stroke-width="1.5"/>
+  <text x="1000" y="172" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="22" font-weight="bold" fill="#2E7D32">模型要点</text>
+  <rect x="1000" y="184" width="120" height="4" fill="#2E7D32"/>
+
+  <g font-family="Microsoft YaHei, SimHei, sans-serif">
+    <text x="1000" y="232" font-size="18" font-weight="bold" fill="#2E7D32">场景</text>
+    <text x="1000" y="260" font-size="17" fill="#333333">大规模静态再平衡（上千个站点）</text>
+
+    <text x="1000" y="326" font-size="18" font-weight="bold" fill="#2E7D32">核心思路</text>
+    <text x="1000" y="354" font-size="17" fill="#333333">把原问题分解为“装卸量 + 路径”两个层次</text>
+
+    <text x="1000" y="420" font-size="18" font-weight="bold" fill="#2E7D32">分解步骤</text>
+    <text x="1000" y="448" font-size="17" fill="#333333">① 定装卸量 → ② 聚类划区 → ③ 路径与局部搜索</text>
+
+    <text x="1000" y="514" font-size="18" font-weight="bold" fill="#2E7D32">求解方式</text>
+    <text x="1000" y="542" font-size="17" fill="#333333">数学模型 + 聚类 + 局部搜索（数学启发式）</text>
+
+    <text x="1000" y="608" font-size="18" font-weight="bold" fill="#2E7D32">主要收益</text>
+    <text x="1000" y="636" font-size="17" fill="#333333">计算时间大幅缩短，可处理上千个站点</text>
+
+    <text x="1000" y="702" font-size="18" font-weight="bold" fill="#2E7D32">主要局限</text>
+    <text x="1000" y="730" font-size="17" fill="#C0392B">解为近优；仍建立在有桩、静态假设上</text>
+  </g>
+</svg>

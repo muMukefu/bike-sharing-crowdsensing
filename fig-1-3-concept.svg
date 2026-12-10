@@ -1,185 +1,225 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1000" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1140" viewBox="0 0 1800 1140">
   <defs>
-    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+    <marker id="gray" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#64748B"/>
+    </marker>
+    <marker id="teal" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#0F766E"/>
+    </marker>
   </defs>
-  <rect width="1560" height="1000" fill="#f8fafc"/>
+  <rect width="1800" height="1140" fill="#FFFFFF"/>
 
-  <!-- 标题 -->
-  <rect x="40" y="24" width="96" height="24" rx="12" fill="#f5f3ff" stroke="#ddd6fe"/>
-  <text x="88" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6d28d9">方案构想</text>
-  <text x="40" y="92" font-size="25" font-weight="700" fill="#0f172a">方案构想：从用户上报到调度闭环</text>
-  <text x="40" y="118" font-size="12.5" fill="#64748b">① 众包补感知 → ② 模型预测 → ③ 缺口一目了然 → ④ 激励调度，再回到下一轮</text>
+  <!-- 顶部标题 -->
+  <text x="60" y="82" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="36" font-weight="bold" fill="#1F2937">方案构想：感知 — 预测 — 调度 闭环</text>
+  <text x="60" y="120" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" fill="#64748B">订单之外补全需求 → 网格化提前预测 → 用激励引导用户完成再平衡</text>
 
-  <!-- ===================== 面板容器 ===================== -->
+  <!-- 卡片阴影 -->
+  <rect x="45" y="175" width="840" height="400" rx="14" fill="#0F172A" opacity="0.05"/>
+  <rect x="925" y="175" width="840" height="400" rx="14" fill="#0F172A" opacity="0.05"/>
+  <rect x="45" y="615" width="840" height="400" rx="14" fill="#0F172A" opacity="0.05"/>
+  <rect x="925" y="615" width="840" height="400" rx="14" fill="#0F172A" opacity="0.05"/>
+
+  <!-- ========== ① 众包感知 ========== -->
+  <rect x="40" y="170" width="840" height="400" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="42" y="172" width="836" height="8" rx="4" fill="#0F766E"/>
+  <circle cx="88" cy="222" r="24" fill="#0F766E"/>
+  <text x="88" y="230" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="126" y="232" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="26" font-weight="bold" fill="#0F766E">众包感知：补全订单之外的需求</text>
+
   <g>
-    <rect x="43" y="153" width="720" height="390" rx="18" fill="#0f172a" opacity="0.05"/>
-    <rect x="40" y="150" width="720" height="390" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
-    <rect x="803" y="153" width="720" height="390" rx="18" fill="#0f172a" opacity="0.05"/>
-    <rect x="800" y="150" width="720" height="390" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
-    <rect x="803" y="583" width="720" height="390" rx="18" fill="#0f172a" opacity="0.05"/>
-    <rect x="800" y="580" width="720" height="390" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
-    <rect x="43" y="583" width="720" height="390" rx="18" fill="#0f172a" opacity="0.05"/>
-    <rect x="40" y="580" width="720" height="390" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <!-- 人 -->
+    <circle cx="120" cy="320" r="22" fill="#F2C9A0"/>
+    <line x1="120" y1="342" x2="120" y2="420" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+    <line x1="120" y1="420" x2="100" y2="472" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+    <line x1="120" y1="420" x2="140" y2="472" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+    <line x1="120" y1="360" x2="160" y2="372" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+    <!-- 手机 -->
+    <rect x="160" y="332" width="54" height="98" rx="9" fill="#1F2937"/>
+    <rect x="168" y="342" width="38" height="72" rx="4" fill="#E0F2FE"/>
+    <circle cx="187" cy="423" r="4" fill="#94A3B8"/>
+    <!-- 水波 -->
+    <g fill="none" stroke="#0F766E" stroke-width="3.5">
+      <circle cx="190" cy="382" r="42" opacity="0.55"/>
+      <circle cx="190" cy="382" r="74" opacity="0.38"/>
+      <circle cx="190" cy="382" r="106" opacity="0.24"/>
+      <circle cx="190" cy="382" r="138" opacity="0.12"/>
+    </g>
+    <g fill="#0F766E">
+      <circle cx="232" cy="382" r="4.5"/><circle cx="190" cy="308" r="4.5"/>
+      <circle cx="296" cy="382" r="4.5"/><circle cx="190" cy="244" r="4.5"/>
+    </g>
+    <!-- 边缘节点 -->
+    <line x1="460" y1="300" x2="460" y2="390" stroke="#334155" stroke-width="4"/>
+    <path d="M 430 390 L 490 390 L 475 350 L 445 350 Z" fill="#334155"/>
+    <rect x="418" y="392" width="84" height="46" rx="6" fill="#334155"/>
+    <text x="460" y="421" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">边缘节点</text>
+    <!-- 上行箭头 -->
+    <line x1="336" y1="382" x2="410" y2="382" stroke="#0F766E" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#teal)"/>
+    <text x="372" y="366" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" fill="#0F766E" text-anchor="middle">反馈上行</text>
+    <text x="250" y="528" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#0F766E" text-anchor="middle">水波＝以手机为原点的反馈信号，向边缘汇聚</text>
   </g>
 
-  <!-- ============ ① 感知 ============ -->
-  <circle cx="76" cy="186" r="18" fill="#0d9488"/>
-  <text x="76" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1</text>
-  <text x="106" y="192" font-size="16" font-weight="700" fill="#0f172a">感知 · 众包补全需求</text>
-  <text x="76" y="222" font-size="11" fill="#94a3b8">订单只记“成交”；无车时一键上报</text>
-  <text x="76" y="242" font-size="10.5" fill="#b0b9c6">众包反馈补全订单中“看不见”的未满足需求</text>
-
-  <line x1="70" y1="515" x2="735" y2="515" stroke="#cbd5e1" stroke-width="2"/>
-  <!-- 空车桩 -->
-  <line x1="86" y1="490" x2="170" y2="490" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-  <g stroke="#94a3b8" stroke-width="4" stroke-linecap="round">
-    <line x1="92" y1="490" x2="92" y2="458"/><line x1="126" y1="490" x2="126" y2="458"/><line x1="160" y1="490" x2="160" y2="458"/>
-  </g>
-  <!-- 人 -->
-  <circle cx="212" cy="352" r="20" fill="#f1f5f9" stroke="#475569" stroke-width="4"/>
-  <g stroke="#475569" stroke-width="5" fill="none" stroke-linecap="round">
-    <path d="M212 372 V440"/>
-    <path d="M212 396 L178 424"/>
-    <path d="M212 390 L248 360"/>
-    <path d="M212 440 L194 502"/>
-    <path d="M212 440 L232 502"/>
-  </g>
-  <!-- 手机 -->
-  <rect x="246" y="326" width="20" height="36" rx="4" fill="#0f172a"/>
-  <rect x="249" y="330" width="14" height="26" rx="2" fill="#38bdf8"/>
-  <!-- 气泡 -->
-  <rect x="96" y="276" width="122" height="46" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-  <text x="157" y="305" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b91c1c">无车可用！</text>
-  <path d="M150 322 l8 16 l12 -16 z" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
-  <!-- 数据波 -->
-  <g stroke="#14b8a6" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.9">
-    <path d="M600 360 q14 -12 28 0 t28 0 t28 0 t28 0 t28 0 t28 0"/>
-    <path d="M600 386 q14 -12 28 0 t28 0 t28 0 t28 0 t28 0 t28 0"/>
-    <path d="M600 412 q14 -12 28 0 t28 0 t28 0 t28 0 t28 0 t28 0"/>
+  <g font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" fill="#334155">
+    <rect x="512" y="298" width="10" height="10" fill="#0F766E"/>
+    <text x="536" y="309">无车时一键反馈</text>
+    <rect x="512" y="358" width="10" height="10" fill="#0F766E"/>
+    <text x="536" y="369">附带位置 / 时间 / 图片</text>
+    <rect x="512" y="418" width="10" height="10" fill="#0F766E"/>
+    <text x="536" y="429">边缘交叉校验有效性</text>
+    <rect x="512" y="478" width="10" height="10" fill="#0F766E"/>
+    <text x="536" y="489">补全隐性未满足需求</text>
   </g>
 
-  <!-- ============ ② 预测 ============ -->
-  <circle cx="836" cy="186" r="18" fill="#4f46e5"/>
-  <text x="836" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2</text>
-  <text x="866" y="192" font-size="16" font-weight="700" fill="#0f172a">预测 · 训练与预判</text>
-  <text x="836" y="222" font-size="11" fill="#94a3b8">借还量 + 时段 + 反馈特征 → XGBoost</text>
-  <text x="836" y="242" font-size="10.5" fill="#b0b9c6">特征：借还量 · 时段 · 星期 · 有效反馈次数 F</text>
+  <!-- ========== ② 需求预测 ========== -->
+  <rect x="920" y="170" width="840" height="400" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="922" y="172" width="836" height="8" rx="4" fill="#2F5597"/>
+  <circle cx="968" cy="222" r="24" fill="#2F5597"/>
+  <text x="968" y="230" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="1006" y="232" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="26" font-weight="bold" fill="#2F5597">需求预测：XGBoost 提前预判</text>
 
-  <line x1="830" y1="510" x2="1490" y2="510" stroke="#cbd5e1" stroke-width="2"/>
-  <!-- 输入波 -->
-  <g stroke="#818cf8" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.9">
-    <path d="M812 330 q12 -10 24 0 t24 0 t24 0 t24 0 t24 0 t24 0"/>
-    <path d="M812 356 q12 -10 24 0 t24 0 t24 0 t24 0 t24 0 t24 0"/>
-  </g>
-  <!-- 显示器 -->
-  <rect x="1010" y="286" width="320" height="196" rx="12" fill="#0f172a"/>
-  <rect x="1024" y="300" width="292" height="150" rx="6" fill="#0b1220"/>
-  <line x1="1044" y1="432" x2="1286" y2="432" stroke="#1e3a5f" stroke-width="2"/>
-  <line x1="1044" y1="432" x2="1044" y2="318" stroke="#1e3a5f" stroke-width="2"/>
-  <polyline points="1054,414 1094,392 1134,404 1174,360 1214,350 1264,320" fill="none" stroke="#38bdf8" stroke-width="3"/>
-  <rect x="1054" y="418" width="10" height="14" fill="#22d3ee" opacity="0.6"/>
-  <rect x="1094" y="414" width="10" height="18" fill="#22d3ee" opacity="0.6"/>
-  <rect x="1134" y="410" width="10" height="22" fill="#22d3ee" opacity="0.6"/>
-  <rect x="1174" y="404" width="10" height="28" fill="#22d3ee" opacity="0.6"/>
-  <g transform="translate(1250,306)">
-    <rect x="0" y="0" width="50" height="28" rx="8" fill="#4f46e5"/>
-    <text x="25" y="20" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">ŷ</text>
-  </g>
-  <rect x="1150" y="482" width="40" height="18" fill="#334155"/>
-  <rect x="1118" y="500" width="104" height="10" rx="4" fill="#334155"/>
-  <!-- 服务器机架 -->
-  <rect x="1352" y="300" width="96" height="186" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
-  <g stroke="#c7d2fe" stroke-width="2">
-    <line x1="1352" y1="337" x2="1448" y2="337"/><line x1="1352" y1="374" x2="1448" y2="374"/>
-    <line x1="1352" y1="411" x2="1448" y2="411"/><line x1="1352" y1="448" x2="1448" y2="448"/>
-  </g>
-  <g fill="#22c55e"><circle cx="1434" cy="318" r="3.5"/><circle cx="1434" cy="355" r="3.5"/><circle cx="1434" cy="392" r="3.5"/><circle cx="1434" cy="429" r="3.5"/><circle cx="1434" cy="466" r="3.5"/></g>
-
-  <!-- ============ ③ 缺口冒泡 ============ -->
-  <circle cx="836" cy="616" r="18" fill="#d97706"/>
-  <text x="836" y="622" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">3</text>
-  <text x="866" y="622" font-size="16" font-weight="700" fill="#0f172a">成果 · 缺口一目了然</text>
-  <text x="836" y="652" font-size="11" fill="#94a3b8">模型输出：何处缺车、何时淤积</text>
-  <text x="836" y="672" font-size="10.5" fill="#b0b9c6">橙格＝缺车（需求高）　蓝格＝淤积（供给多）</text>
-
-  <path d="M1074 640 L1088 706 L1122 700 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="1050" y="676" width="300" height="252" rx="42" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
-  <!-- 网格 -->
-  <g stroke="#e2e8f0" stroke-width="1.5">
-    <rect x="1078" y="714" width="62" height="62" rx="8" fill="#fed7aa"/>
-    <rect x="1152" y="714" width="62" height="62" rx="8" fill="#ffffff"/>
-    <rect x="1226" y="714" width="62" height="62" rx="8" fill="#bfdbfe"/>
-    <rect x="1078" y="788" width="62" height="62" rx="8" fill="#ffffff"/>
-    <rect x="1152" y="788" width="62" height="62" rx="8" fill="#ffffff"/>
-    <rect x="1226" y="788" width="62" height="62" rx="8" fill="#fed7aa"/>
-    <rect x="1078" y="862" width="62" height="62" rx="8" fill="#bfdbfe"/>
-    <rect x="1152" y="862" width="62" height="62" rx="8" fill="#ffffff"/>
-    <rect x="1226" y="862" width="62" height="62" rx="8" fill="#fed7aa"/>
-  </g>
-  <g font-size="18" font-weight="700" text-anchor="middle">
-    <text x="1109" y="753" fill="#b45309">缺</text>
-    <text x="1257" y="753" fill="#1d4ed8">淤</text>
-    <text x="1257" y="827" fill="#b45309">缺</text>
-    <text x="1109" y="901" fill="#1d4ed8">淤</text>
-    <text x="1257" y="901" fill="#b45309">缺</text>
-  </g>
-  <circle cx="1183" cy="819" r="4" fill="#cbd5e1"/>
-  <!-- 图例 -->
-  <rect x="1372" y="742" width="18" height="18" rx="4" fill="#fed7aa" stroke="#fbbf24"/>
-  <text x="1398" y="756" font-size="12.5" fill="#475569">缺车</text>
-  <rect x="1372" y="774" width="18" height="18" rx="4" fill="#bfdbfe" stroke="#93c5fd"/>
-  <text x="1398" y="788" font-size="12.5" fill="#475569">淤积</text>
-
-  <!-- ③→④ 箭头：在左间隙向右（从右面板到左面板）-->
-
-  <!-- ============ ④ 调度 ============ -->
-  <circle cx="76" cy="616" r="18" fill="#2563eb"/>
-  <text x="76" y="622" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">4</text>
-  <text x="106" y="622" font-size="16" font-weight="700" fill="#0f172a">调度 · 激励再平衡</text>
-  <text x="76" y="652" font-size="11" fill="#94a3b8">券 / 红包引导用户把车骑向缺车区</text>
-  <text x="76" y="672" font-size="10.5" fill="#b0b9c6">用户侧再平衡优先，剩余缺口由人工调度兜底</text>
-
-  <line x1="70" y1="930" x2="735" y2="930" stroke="#cbd5e1" stroke-width="2"/>
-  <!-- 左侧淤积：三辆小车 -->
-  <g stroke="#1e293b" stroke-width="3" fill="none" stroke-linecap="round">
-    <circle cx="96" cy="906" r="14"/><circle cx="140" cy="906" r="14"/><path d="M96 906 L110 878 L132 878 L140 906"/><path d="M110 878 L120 906"/>
-    <circle cx="190" cy="906" r="14"/><circle cx="234" cy="906" r="14"/><path d="M190 906 L204 878 L226 878 L234 906"/><path d="M204 878 L214 906"/>
-    <circle cx="284" cy="906" r="14"/><circle cx="328" cy="906" r="14"/><path d="M284 906 L298 878 L320 878 L328 906"/><path d="M298 878 L308 906"/>
-  </g>
-  <text x="212" y="856" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">淤积区</text>
-  <!-- 右侧缺车空桩 -->
-  <line x1="560" y1="900" x2="700" y2="900" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-  <g stroke="#94a3b8" stroke-width="4" stroke-linecap="round">
-    <line x1="568" y1="900" x2="568" y2="866"/><line x1="612" y1="900" x2="612" y2="866"/>
-    <line x1="656" y1="900" x2="656" y2="866"/><line x1="696" y1="900" x2="696" y2="866"/>
-  </g>
-  <text x="630" y="946" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">缺车区</text>
-  <!-- 引导搬运箭头 -->
-  <path d="M330 778 H536" stroke="#2563eb" stroke-width="4" stroke-dasharray="9 6" marker-end="url(#ar)"/>
-  <text x="430" y="766" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">引导搬运</text>
-  <!-- 骑手 -->
-  <g stroke="#1e293b" stroke-width="4" fill="none" stroke-linecap="round">
-    <circle cx="388" cy="906" r="22"/><circle cx="460" cy="906" r="22"/>
-    <path d="M388 906 L420 858 L452 858 L460 906"/><path d="M420 858 L434 906"/>
-  </g>
-  <circle cx="434" cy="806" r="13" fill="#f1f5f9" stroke="#475569" stroke-width="4"/>
-  <g stroke="#475569" stroke-width="4.5" fill="none" stroke-linecap="round">
-    <path d="M430 820 L424 862"/><path d="M428 832 L452 848"/><path d="M424 862 L440 892"/>
-  </g>
-  <g stroke="#94a3b8" stroke-width="3" stroke-linecap="round">
-    <line x1="360" y1="830" x2="336" y2="830"/><line x1="362" y1="852" x2="332" y2="852"/><line x1="366" y1="874" x2="340" y2="874"/>
-  </g>
-  <!-- 优惠券 -->
-  <g transform="translate(486,700)">
-    <rect x="0" y="0" width="80" height="48" rx="9" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
-    <line x1="54" y1="2" x2="54" y2="46" stroke="#fdba74" stroke-width="2" stroke-dasharray="4 4"/>
-    <text x="27" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#ea580c">券</text>
+  <g>
+    <!-- 笔记本 -->
+    <rect x="990" y="330" width="270" height="170" rx="8" fill="#0F172A"/>
+    <rect x="1000" y="340" width="250" height="150" rx="4" fill="#F8FAFC"/>
+    <!-- 坐标轴 -->
+    <line x1="1022" y1="466" x2="1226" y2="466" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="1022" y1="360" x2="1022" y2="466" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- 预测带 -->
+    <path d="M 1040 448 L 1120 418 L 1200 392 L 1200 372 L 1120 398 L 1040 428 Z" fill="#DBEAFE" opacity="0.85"/>
+    <!-- 实测曲线 -->
+    <path d="M 1040 448 C 1070 440, 1090 425, 1120 418 C 1150 410, 1175 398, 1205 386" fill="none" stroke="#2F5597" stroke-width="3.5"/>
+    <!-- 预测虚线 -->
+    <path d="M 1205 386 C 1215 382, 1222 378, 1228 372" fill="none" stroke="#C55A11" stroke-width="3" stroke-dasharray="7 5"/>
+    <text x="1216" y="362" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" font-weight="bold" fill="#C55A11">ŷ</text>
+    <!-- 屏幕文字 -->
+    <text x="1040" y="372" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" fill="#64748B">未来需求预测</text>
+    <!-- 底座 -->
+    <rect x="990" y="500" width="270" height="14" rx="4" fill="#334155"/>
+    <!-- 服务器 -->
+    <rect x="1330" y="350" width="92" height="130" rx="8" fill="#334155"/>
+    <rect x="1342" y="364" width="68" height="18" rx="3" fill="#94A3B8"/>
+    <rect x="1342" y="392" width="68" height="18" rx="3" fill="#94A3B8"/>
+    <rect x="1342" y="420" width="68" height="18" rx="3" fill="#94A3B8"/>
+    <circle cx="1358" cy="460" r="4" fill="#22C55E"/><circle cx="1374" cy="460" r="4" fill="#F59E0B"/>
+    <!-- 特征箭头 -->
+    <line x1="1262" y1="430" x2="1324" y2="430" stroke="#64748B" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#gray)"/>
+    <text x="1292" y="414" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" fill="#64748B" text-anchor="middle">特征</text>
+    <text x="1170" y="548" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#2F5597" text-anchor="middle">输入网格×时段特征，输出未来若干小时需求</text>
   </g>
 
-  <!-- ===================== 流程箭头（间隙中） ===================== -->
-  <line x1="762" y1="470" x2="796" y2="470" stroke="#94a3b8" stroke-width="3" marker-end="url(#ar)"/>
-  <line x1="1300" y1="542" x2="1300" y2="576" stroke="#94a3b8" stroke-width="3" marker-end="url(#ar)"/>
-  <line x1="796" y1="780" x2="762" y2="780" stroke="#94a3b8" stroke-width="3" marker-end="url(#ar)"/>
-  <line x1="330" y1="576" x2="330" y2="542" stroke="#94a3b8" stroke-width="3" marker-end="url(#ar)"/>
-  <text x="330" y="598" text-anchor="middle" font-size="10.5" fill="#64748b">闭环</text>
+  <g font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" fill="#334155">
+    <rect x="1420" y="298" width="10" height="10" fill="#2F5597"/>
+    <text x="1444" y="309">网格化 1 km × 2 h</text>
+    <rect x="1420" y="358" width="10" height="10" fill="#2F5597"/>
+    <text x="1444" y="369">特征含反馈次数 F</text>
+    <rect x="1420" y="418" width="10" height="10" fill="#2F5597"/>
+    <text x="1444" y="429">XGBoost 输出需求 ŷ</text>
+    <rect x="1420" y="478" width="10" height="10" fill="#2F5597"/>
+    <text x="1444" y="489">提前预测留调度窗口</text>
+  </g>
+
+  <!-- ========== ③ 缺口识别 ========== -->
+  <rect x="920" y="610" width="840" height="400" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="922" y="612" width="836" height="8" rx="4" fill="#C55A11"/>
+  <circle cx="968" cy="662" r="24" fill="#C55A11"/>
+  <text x="968" y="670" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="1006" y="672" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="26" font-weight="bold" fill="#C55A11">缺口识别：把预测变成调度清单</text>
+
+  <g>
+    <!-- 3x3 网格 -->
+    <rect x="990" y="720" width="196" height="196" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <g stroke="#FFFFFF" stroke-width="3">
+      <rect x="996" y="726" width="58" height="58" fill="#F2994A"/>
+      <rect x="1059" y="726" width="58" height="58" fill="#E5E7EB"/>
+      <rect x="1122" y="726" width="58" height="58" fill="#4A78C2"/>
+      <rect x="996" y="789" width="58" height="58" fill="#E5E7EB"/>
+      <rect x="1059" y="789" width="58" height="58" fill="#F2994A"/>
+      <rect x="1122" y="789" width="58" height="58" fill="#E5E7EB"/>
+      <rect x="996" y="852" width="58" height="58" fill="#4A78C2"/>
+      <rect x="1059" y="852" width="58" height="58" fill="#E5E7EB"/>
+      <rect x="1122" y="852" width="58" height="58" fill="#F2994A"/>
+    </g>
+    <text x="1025" y="762" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">缺</text>
+    <text x="1151" y="762" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">淤</text>
+    <text x="1088" y="825" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">缺</text>
+    <text x="1025" y="888" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">淤</text>
+    <text x="1151" y="888" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">缺</text>
+    <!-- 图例 -->
+    <rect x="990" y="932" width="16" height="16" fill="#F2994A"/>
+    <text x="1014" y="946" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#334155">缺车区</text>
+    <rect x="1090" y="932" width="16" height="16" fill="#4A78C2"/>
+    <text x="1114" y="946" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#334155">淤积区</text>
+    <!-- 输出卡 -->
+    <rect x="1220" y="726" width="170" height="104" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5"/>
+    <text x="1240" y="756" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="bold" fill="#C55A11">预测输出</text>
+    <text x="1240" y="784" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#C55A11">缺车 3 区</text>
+    <text x="1240" y="810" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#2F5597">淤积 2 区</text>
+    <text x="1170" y="1000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#C55A11" text-anchor="middle">预测结果直接对应调度动作</text>
+  </g>
+
+  <g font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" fill="#334155">
+    <rect x="1420" y="738" width="10" height="10" fill="#C55A11"/>
+    <text x="1444" y="749">对比 ŷ 与现有存量</text>
+    <rect x="1420" y="798" width="10" height="10" fill="#C55A11"/>
+    <text x="1444" y="809">橙＝缺车 蓝＝淤积</text>
+    <rect x="1420" y="858" width="10" height="10" fill="#C55A11"/>
+    <text x="1444" y="869">生成双向调度清单</text>
+    <rect x="1420" y="918" width="10" height="10" fill="#C55A11"/>
+    <text x="1444" y="929">下界校正 ŷ ≥ D + F</text>
+  </g>
+
+  <!-- ========== ④ 激励调度 ========== -->
+  <rect x="40" y="610" width="840" height="400" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="42" y="612" width="836" height="8" rx="4" fill="#2E7D32"/>
+  <circle cx="88" cy="662" r="24" fill="#2E7D32"/>
+  <text x="88" y="670" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="126" y="672" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="26" font-weight="bold" fill="#2E7D32">用户激励调度：小惠换大成本</text>
+
+  <g>
+    <!-- 优惠券 -->
+    <rect x="80" y="730" width="110" height="62" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="135" y="758" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" font-weight="bold" fill="#B45309" text-anchor="middle">优惠券</text>
+    <text x="135" y="780" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" fill="#B45309" text-anchor="middle">骑行红包</text>
+    <!-- 骑手 -->
+    <circle cx="260" cy="724" r="20" fill="#F2C9A0"/>
+    <line x1="260" y1="744" x2="260" y2="806" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+    <line x1="260" y1="806" x2="242" y2="852" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+    <line x1="260" y1="806" x2="278" y2="852" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+    <line x1="260" y1="766" x2="298" y2="780" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+    <!-- 车辆转移箭头 -->
+    <line x1="320" y1="822" x2="470" y2="822" stroke="#2E7D32" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#teal)"/>
+    <g stroke="#2E7D32" stroke-width="2.5" fill="none">
+      <circle cx="350" cy="832" r="9"/><circle cx="374" cy="832" r="9"/><line x1="350" y1="832" x2="362" y2="816"/><line x1="362" y1="816" x2="374" y2="832"/>
+      <circle cx="404" cy="832" r="9"/><circle cx="428" cy="832" r="9"/><line x1="404" y1="832" x2="416" y2="816"/><line x1="416" y1="816" x2="428" y2="832"/>
+    </g>
+    <text x="395" y="800" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#2E7D32" text-anchor="middle">淤积 → 缺车</text>
+    <!-- 卡车兜底 -->
+    <rect x="320" y="880" width="80" height="30" rx="4" fill="#94A3B8"/>
+    <rect x="400" y="888" width="30" height="22" rx="3" fill="#64748B"/>
+    <circle cx="340" cy="912" r="9" fill="#334155"/><circle cx="412" cy="912" r="9" fill="#334155"/>
+    <text x="375" y="948" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#64748B" text-anchor="middle">剩余缺口：人工兜底</text>
+  </g>
+
+  <g font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" fill="#334155">
+    <rect x="512" y="738" width="10" height="10" fill="#2E7D32"/>
+    <text x="536" y="749">骑入缺车区得红包</text>
+    <rect x="512" y="798" width="10" height="10" fill="#2E7D32"/>
+    <text x="536" y="809">骑出淤积区得优惠券</text>
+    <rect x="512" y="858" width="10" height="10" fill="#2E7D32"/>
+    <text x="536" y="869">孤立车优先小额激励</text>
+    <rect x="512" y="918" width="10" height="10" fill="#2E7D32"/>
+    <text x="536" y="929">剩余缺口运维兜底</text>
+  </g>
+
+  <!-- 卡片间箭头 -->
+  <g stroke="#64748B" stroke-width="2.5" marker-end="url(#gray)">
+    <line x1="882" y1="370" x2="914" y2="370"/>
+    <line x1="1340" y1="572" x2="1340" y2="604"/>
+    <line x1="918" y1="810" x2="886" y2="810"/>
+    <line x1="460" y1="608" x2="460" y2="576"/>
+  </g>
+
+  <!-- 底部闭环 -->
+  <rect x="40" y="1042" width="1720" height="62" rx="12" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="900" y="1081" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" font-weight="bold" fill="#334155" text-anchor="middle">闭环：感知 → 预测 → 调度 → 效果回流，进入下一轮</text>
 </svg>

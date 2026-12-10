@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100">
+  <defs>
+    <marker id="mk" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3.5 L0,7 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1800" height="1100" fill="#FFFFFF"/>
+
+  <text x="60" y="52" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="32" font-weight="bold" fill="#1F2937">方案构想时序图：感知 — 预测 — 调度</text>
+
+  <!-- 参与者 -->
+  <g font-family="Microsoft YaHei, SimHei, sans-serif" text-anchor="middle">
+    <rect x="80" y="80" width="280" height="70" rx="10" fill="#0F766E"/>
+    <text x="220" y="112" font-size="19" font-weight="bold" fill="#FFFFFF">用户 App（手机）</text>
+    <text x="220" y="136" font-size="15" fill="#D1FAE5">反馈 · 接券</text>
+
+    <rect x="430" y="80" width="280" height="70" rx="10" fill="#6B46C1"/>
+    <text x="570" y="112" font-size="19" font-weight="bold" fill="#FFFFFF">边缘节点</text>
+    <text x="570" y="136" font-size="15" fill="#EDE9FE">实时校验</text>
+
+    <rect x="780" y="80" width="280" height="70" rx="10" fill="#2F5597"/>
+    <text x="920" y="112" font-size="19" font-weight="bold" fill="#FFFFFF">云端平台（数据+模型）</text>
+    <text x="920" y="136" font-size="15" fill="#DBEAFE">特征 · 训练 · 预测</text>
+
+    <rect x="1130" y="80" width="280" height="70" rx="10" fill="#C55A11"/>
+    <text x="1270" y="112" font-size="19" font-weight="bold" fill="#FFFFFF">调度模块</text>
+    <text x="1270" y="136" font-size="15" fill="#FDE68A">清单 · 激励</text>
+
+    <rect x="1480" y="80" width="280" height="70" rx="10" fill="#475569"/>
+    <text x="1620" y="112" font-size="19" font-weight="bold" fill="#FFFFFF">运维人员</text>
+    <text x="1620" y="136" font-size="15" fill="#E2E8F0">人工兜底</text>
+  </g>
+
+  <!-- 生命线 -->
+  <g stroke="#B6C2D2" stroke-width="1.6" stroke-dasharray="8 7">
+    <line x1="220" y1="150" x2="220" y2="980"/>
+    <line x1="570" y1="150" x2="570" y2="980"/>
+    <line x1="920" y1="150" x2="920" y2="980"/>
+    <line x1="1270" y1="150" x2="1270" y2="980"/>
+    <line x1="1620" y1="150" x2="1620" y2="980"/>
+  </g>
+
+  <!-- 激活条 -->
+  <rect x="214" y="200" width="12" height="190" fill="#CCFBF1"/>
+  <rect x="564" y="260" width="12" height="190" fill="#EDE9FE"/>
+  <rect x="914" y="440" width="12" height="260" fill="#DBEAFE"/>
+  <rect x="1264" y="680" width="12" height="260" fill="#FDE68A"/>
+
+  <!-- alt 片段 -->
+  <rect x="200" y="300" width="500" height="120" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="204" y="294" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" fill="#475569">alt 反馈校验</text>
+
+  <!-- loop 片段 -->
+  <rect x="880" y="480" width="320" height="190" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="884" y="472" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" fill="#475569">loop 每 2 小时滚动预测</text>
+
+  <!-- 消息 -->
+  <g stroke="#475569" stroke-width="2" fill="none">
+    <!-- 1 自消息 -->
+    <path d="M 220 202 L 275 202 L 275 218 L 226 218" marker-end="url(#mk)"/>
+    <!-- 2 -->
+    <line x1="226" y1="270" x2="562" y2="270" marker-end="url(#mk)"/>
+    <!-- 3 自消息 -->
+    <path d="M 570 322 L 625 322 L 625 338 L 576 338" marker-end="url(#mk)"/>
+    <!-- 4 返回 -->
+    <line x1="564" y1="390" x2="228" y2="390" marker-end="url(#mk)" stroke-dasharray="8 6"/>
+    <!-- 5 -->
+    <line x1="576" y1="450" x2="912" y2="450" marker-end="url(#mk)"/>
+    <!-- 6 自消息 -->
+    <path d="M 920 502 L 975 502 L 975 518 L 926 518" marker-end="url(#mk)"/>
+    <!-- 7 自消息 -->
+    <path d="M 920 562 L 975 562 L 975 578 L 926 578" marker-end="url(#mk)"/>
+    <!-- 8 自消息 -->
+    <path d="M 920 622 L 975 622 L 975 638 L 926 638" marker-end="url(#mk)"/>
+    <!-- 9 -->
+    <line x1="926" y1="690" x2="1262" y2="690" marker-end="url(#mk)"/>
+    <!-- 10 -->
+    <line x1="1264" y1="750" x2="228" y2="750" marker-end="url(#mk)"/>
+    <!-- 11 -->
+    <line x1="1276" y1="810" x2="1612" y2="810" marker-end="url(#mk)"/>
+    <!-- 12 返回 -->
+    <line x1="1614" y1="870" x2="1282" y2="870" marker-end="url(#mk)" stroke-dasharray="8 6"/>
+    <!-- 13 返回 -->
+    <line x1="1264" y1="930" x2="928" y2="930" marker-end="url(#mk)" stroke-dasharray="8 6"/>
+  </g>
+
+  <!-- 消息文字 -->
+  <g font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#334155">
+    <text x="286" y="212">搜索附近车辆 / 目视无车</text>
+    <text x="394" y="262" text-anchor="middle">一键反馈：位置、时间、图片</text>
+    <text x="636" y="332">交叉校验后台车辆分布</text>
+    <text x="396" y="382" text-anchor="middle">反馈有效 / 无效</text>
+    <text x="744" y="442" text-anchor="middle">有效反馈 F + 订单数据 D</text>
+    <text x="986" y="512">网格化 + 特征构建（含 F）</text>
+    <text x="986" y="572">训练 XGBoost，预测需求 ŷ</text>
+    <text x="986" y="632">下界校正：ŷ ≥ D + F</text>
+    <text x="1094" y="682" text-anchor="middle">缺车 / 淤积清单</text>
+    <text x="746" y="742" text-anchor="middle">优惠券 / 骑行红包</text>
+    <text x="1444" y="802" text-anchor="middle">剩余缺口派单</text>
+    <text x="1448" y="862" text-anchor="middle">执行结果（回流）</text>
+    <text x="1096" y="922" text-anchor="middle">调度效果回流云端</text>
+  </g>
+
+  <!-- 底部说明 -->
+  <g font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#475569">
+    <text x="60" y="1018">说明：实线为请求 / 数据上行，虚线为返回 / 结果回流；loop 表示按固定周期滚动预测。</text>
+    <text x="60" y="1050">闭环：调度效果回流至云端，进入下一轮「感知 — 预测 — 调度」。</text>
+  </g>
+</svg>

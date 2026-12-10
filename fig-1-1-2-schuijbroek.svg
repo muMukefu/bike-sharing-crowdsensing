@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="ao" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#C55A11"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <!-- 标题条 -->
+  <rect x="40" y="28" width="1520" height="76" rx="12" fill="#C55A11"/>
+  <text x="72" y="78" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="30" font-weight="bold" fill="#FFFFFF">Schuijbroek 等 [3]：库存再平衡 + 车辆路径</text>
+  <text x="1528" y="76" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#FBE4D2" text-anchor="end">EJOR, 2017</text>
+
+  <!-- 左侧场景 -->
+  <rect x="40" y="124" width="900" height="736" rx="12" fill="#FAFBFD" stroke="#E1E6EE" stroke-width="1.5"/>
+  <rect x="48" y="132" width="884" height="720" rx="8" fill="#F7FAFC"/>
+  <text x="80" y="172" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" fill="#555555">将站点网络划分为若干簇，库存调整与路径规划同时决定</text>
+
+  <!-- 簇 -->
+  <g>
+    <ellipse cx="270" cy="380" rx="180" ry="128" fill="#FDF1E7" stroke="#D79B6A" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="150" y="286" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C55A11">簇 A</text>
+
+    <ellipse cx="690" cy="400" rx="200" ry="132" fill="#EAF1FB" stroke="#7B9FD1" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="612" y="302" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="bold" fill="#2F5597">簇 B</text>
+  </g>
+
+  <!-- 站点（颜色表示状态） -->
+  <g>
+    <!-- 簇 A -->
+    <rect x="162" y="338" width="40" height="7" fill="#E05B5B"/><circle cx="170" cy="356" r="6" fill="none" stroke="#E05B5B" stroke-width="2"/><circle cx="194" cy="356" r="6" fill="none" stroke="#E05B5B" stroke-width="2"/>
+    <rect x="250" y="316" width="40" height="7" fill="#4A78C2"/><circle cx="258" cy="334" r="6" fill="none" stroke="#4A78C2" stroke-width="2"/><circle cx="282" cy="334" r="6" fill="none" stroke="#4A78C2" stroke-width="2"/>
+    <rect x="330" y="356" width="40" height="7" fill="#6FBF73"/><circle cx="338" cy="374" r="6" fill="none" stroke="#6FBF73" stroke-width="2"/><circle cx="362" cy="374" r="6" fill="none" stroke="#6FBF73" stroke-width="2"/>
+    <rect x="250" y="416" width="40" height="7" fill="#E05B5B"/><circle cx="258" cy="434" r="6" fill="none" stroke="#E05B5B" stroke-width="2"/><circle cx="282" cy="434" r="6" fill="none" stroke="#E05B5B" stroke-width="2"/>
+
+    <!-- 簇 B -->
+    <rect x="582" y="356" width="40" height="7" fill="#6FBF73"/><circle cx="590" cy="374" r="6" fill="none" stroke="#6FBF73" stroke-width="2"/><circle cx="614" cy="374" r="6" fill="none" stroke="#6FBF73" stroke-width="2"/>
+    <rect x="670" y="334" width="40" height="7" fill="#4A78C2"/><circle cx="678" cy="352" r="6" fill="none" stroke="#4A78C2" stroke-width="2"/><circle cx="702" cy="352" r="6" fill="none" stroke="#4A78C2" stroke-width="2"/>
+    <rect x="760" y="374" width="40" height="7" fill="#E05B5B"/><circle cx="768" cy="392" r="6" fill="none" stroke="#E05B5B" stroke-width="2"/><circle cx="792" cy="392" r="6" fill="none" stroke="#E05B5B" stroke-width="2"/>
+    <rect x="670" y="444" width="40" height="7" fill="#6FBF73"/><circle cx="678" cy="462" r="6" fill="none" stroke="#6FBF73" stroke-width="2"/><circle cx="702" cy="462" r="6" fill="none" stroke="#6FBF73" stroke-width="2"/>
+  </g>
+
+  <!-- 路径与卡车 -->
+  <path d="M 370 430 C 420 600, 560 610, 600 474" fill="none" stroke="#C55A11" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#ao)"/>
+  <g>
+    <rect x="450" y="536" width="130" height="44" rx="4" fill="#E58A4E" stroke="#C55A11" stroke-width="2"/>
+    <rect x="580" y="546" width="42" height="34" rx="3" fill="#C55A11"/>
+    <circle cx="478" cy="584" r="13" fill="#2B2B2B"/><circle cx="478" cy="584" r="5" fill="#9B9B9B"/>
+    <circle cx="602" cy="584" r="13" fill="#2B2B2B"/><circle cx="602" cy="584" r="5" fill="#9B9B9B"/>
+    <g stroke="#FFFFFF" stroke-width="2" fill="none">
+      <circle cx="470" cy="530" r="5"/><circle cx="485" cy="530" r="5"/><line x1="470" y1="530" x2="477" y2="521"/><line x1="477" y1="521" x2="485" y2="530"/>
+      <circle cx="505" cy="530" r="5"/><circle cx="520" cy="530" r="5"/><line x1="505" y1="530" x2="512" y2="521"/><line x1="512" y1="521" x2="520" y2="530"/>
+    </g>
+  </g>
+  <text x="398" y="512" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#C55A11">装卸量</text>
+  <text x="612" y="520" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#C55A11">路径</text>
+
+  <!-- 服务水平示意 -->
+  <rect x="80" y="646" width="380" height="156" rx="10" fill="#FFFFFF" stroke="#E1E6EE" stroke-width="1.5"/>
+  <text x="100" y="680" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C55A11">服务水平约束</text>
+  <text x="100" y="710" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#333333">空桩 / 满桩概率不超过给定阈值</text>
+  <rect x="100" y="728" width="320" height="16" rx="8" fill="#EEEEEE"/>
+  <rect x="100" y="728" width="248" height="16" rx="8" fill="#F0A46B"/>
+  <line x1="388" y1="720" x2="388" y2="752" stroke="#C0392B" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="388" y="772" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" fill="#C0392B" text-anchor="middle">阈值</text>
+
+  <!-- 策略提示 -->
+  <rect x="520" y="700" width="380" height="96" rx="10" fill="#FDF1E7" stroke="#D79B6A" stroke-width="1.5"/>
+  <text x="544" y="734" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C55A11">先聚类 · 后路径</text>
+  <text x="544" y="764" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" fill="#333333">簇内完成库存调整，簇间优化行驶路径</text>
+
+  <!-- 右侧要点 -->
+  <rect x="970" y="124" width="590" height="736" rx="12" fill="#FFFFFF" stroke="#E1E6EE" stroke-width="1.5"/>
+  <text x="1000" y="172" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="22" font-weight="bold" fill="#C55A11">模型要点</text>
+  <rect x="1000" y="184" width="120" height="4" fill="#C55A11"/>
+
+  <g font-family="Microsoft YaHei, SimHei, sans-serif">
+    <text x="1000" y="232" font-size="18" font-weight="bold" fill="#C55A11">场景</text>
+    <text x="1000" y="260" font-size="17" fill="#333333">库存再平衡与车辆路径的联合优化</text>
+
+    <text x="1000" y="326" font-size="18" font-weight="bold" fill="#C55A11">决策内容</text>
+    <text x="1000" y="354" font-size="17" fill="#333333">各站装卸量 + 卡车行驶路线</text>
+
+    <text x="1000" y="420" font-size="18" font-weight="bold" fill="#C55A11">服务约束</text>
+    <text x="1000" y="448" font-size="17" fill="#333333">站点空桩 / 满桩概率不超过给定阈值</text>
+
+    <text x="1000" y="514" font-size="18" font-weight="bold" fill="#C55A11">求解策略</text>
+    <text x="1000" y="542" font-size="17" fill="#333333">先聚类、后路径：簇内调库存，簇间优路径</text>
+
+    <text x="1000" y="608" font-size="18" font-weight="bold" fill="#C55A11">主要特点</text>
+    <text x="1000" y="636" font-size="17" fill="#333333">更贴近实际运营，兼顾服务质量与调度成本</text>
+
+    <text x="1000" y="702" font-size="18" font-weight="bold" fill="#C55A11">主要局限</text>
+    <text x="1000" y="730" font-size="17" fill="#C0392B">依赖固定站点与已知容量；需求仍不可观测</text>
+  </g>
+</svg>
